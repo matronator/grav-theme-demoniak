@@ -1,9 +1,9 @@
 name: Demoniak
 slug: demoniak
 type: theme
-version: 0.1.0
+version: 0.1.2
 description: Theme from Hell
-icon: rebel
+icon: fire
 author:
   name: Matronator
   email: info@matronator.cz
