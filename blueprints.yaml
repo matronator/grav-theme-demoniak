@@ -1,0 +1,51 @@
+name: Demoniak
+slug: demoniak
+type: theme
+version: 0.1.0
+description: Theme from Hell
+icon: rebel
+author:
+  name: Matronator
+  email: info@matronator.cz
+homepage: https://github.com/matronator/grav-theme-demoniak
+demo: http://demoniak.matronator.cz
+keywords: grav, theme, demoniak, dark, matronator, rap, music, blog, underground, hip-hop, hiphop, rapper, cz, czech
+bugs: https://github.com/matronator/grav-theme-demoniak/issues
+readme: https://github.com/matronator/grav-theme-demoniak/blob/develop/README.md
+license: MIT
+
+dependencies:
+  - { name: grav, version: '>=1.6.0' }
+
+form:
+  validation: loose
+  fields:
+    copyright:
+      type: textarea
+      label: THEME_CLEAN_BLOG.ADMIN.COPYRIGHT.LABEL
+      help: THEME_CLEAN_BLOG.ADMIN.COPYRIGHT.HELP
+    favicon:
+      type: text
+      label: THEME_CLEAN_BLOG.ADMIN.FAVICON.LABEL
+      help: THEME_CLEAN_BLOG.ADMIN.FAVICON.HELP
+    default_header_image:
+      type: text
+      label: THEME_CLEAN_BLOG.ADMIN.DEFAULT_HEADER_IMAGE.LABEL
+      help: THEME_CLEAN_BLOG.ADMIN.DEFAULT_HEADER_IMAGE.HELP
+    error_header_image:
+      type: text
+      label: THEME_CLEAN_BLOG.ADMIN.ERROR_HEADER_IMAGE.LABEL
+      help: THEME_CLEAN_BLOG.ADMIN.ERROR_HEADER_IMAGE.HELP
+    social_icons:
+      type: list
+      label: THEME_CLEAN_BLOG.ADMIN.SOCIAL_ICONS.LABEL
+      help: THEME_CLEAN_BLOG.ADMIN.SOCIAL_ICONS.HELP
+      fields:
+        .icon:
+          type: text
+          label: THEME_CLEAN_BLOG.ADMIN.SOCIAL_ICONS.FIELDS.ICON.LABEL
+          help: THEME_CLEAN_BLOG.ADMIN.SOCIAL_ICONS.FIELDS.ICON.HELP
+        .url:
+          type: text
+          label: THEME_CLEAN_BLOG.ADMIN.SOCIAL_ICONS.FIELDS.URL.LABEL
+          help: THEME_CLEAN_BLOG.ADMIN.SOCIAL_ICONS.FIELDS.URL.HELP

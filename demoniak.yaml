@@ -1,0 +1,10 @@
+streams:
+ schemes:
+   theme:
+     type: ReadOnlyStream
+     prefixes:
+       '':
+         - 'user://themes/demoniak'
+         - 'user://themes/clean-blog'
+
+enabled: true

@@ -1,0 +1,30 @@
+<nav class="navbar navbar-expand-lg navbar-dark mb-5" id="mainNav">
+    <div class="container px-4 px-lg-5">
+        {# <a class="navbar-brand" href="{{ base_url == '' ? '/' : base_url }}">{{ site.title }}</a> #}
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            {{ 'THEME_CLEAN_BLOG.MENU'|t }}
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav mx-auto py-4 py-lg-0">
+                {% for p in pages.children.visible %}
+                    {% set has_dropdown = p.header.show_dropdown and p.children.visible.count > 0 %}
+                    <li class="nav-item {{ has_dropdown ? 'dropdown hover-dropdown' : '' }}">
+                        <a class="nav-link px-lg-3 py-2 py-lg-3 {{ has_dropdown ? 'dropdown-toggle' : '' }}" href="{{ p.url }}">
+                            {{ p.menu }}
+                        </a>
+                        {% if has_dropdown %}
+                        <ul class="dropdown-menu">
+                            {% for child in p.children.visible %}
+                            <li>
+                                <a class="dropdown-item" href="{{ child.url }}">{{ child.menu }}</a>
+                            </li>
+                            {% endfor %}
+                        </ul>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</nav>

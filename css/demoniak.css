@@ -1,0 +1,334 @@
+#mainNav {
+  position: -webkit-sticky;
+  position: sticky;
+  top: -1px;
+  border-top: 1px solid transparent;
+  border-bottom: .5px solid #ffffffaa;
+  background: var(--bs-black);
+  z-index: 1030;
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  transition: all 250ms ease;
+}
+#mainNav.stuck {
+  border-bottom: none;
+}
+#mainNav .navbar-brand {
+  font-weight: 800;
+}
+#mainNav .navbar-toggler {
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.75rem;
+  text-transform: uppercase;
+}
+#mainNav .navbar-nav > li.nav-item > a.nav-link {
+  transition: all 250ms ease;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.0625em;
+  text-transform: uppercase;
+}
+@media (min-width: 992px) {
+  #mainNav .navbar-brand {
+    color: #fff;
+  }
+  #mainNav .navbar-brand:focus, #mainNav .navbar-brand:hover {
+    color: rgba(255, 255, 255, 0.8);
+  }
+  #mainNav .navbar-nav > li.nav-item > a.nav-link {
+    color: #fff;
+  }
+  #mainNav .navbar-nav > li.nav-item > a.nav-link:focus, #mainNav .navbar-nav > li.nav-item > a.nav-link:hover {
+    color: rgba(255, 255, 255, 0.8);
+  }
+}
+@media (min-width: 992px) {
+  #mainNav {
+    transition: background-color 0.2s;
+    /* Force Hardware Acceleration in WebKit */
+    transform: translate3d(0, 0, 0);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+  #mainNav.is-visible {
+    /* if the user changes the scrolling direction, we show the header */
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+footer {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  margin-top: 4rem;
+  border-top: .5px solid var(--bs-white);
+}
+
+header.masthead {
+  position: relative;
+  padding-top: 1rem;
+  padding-bottom: 6rem;
+  background: no-repeat center center;
+  background-color: #6c757d;
+  background-size: cover;
+  background-attachment: scroll;
+}
+header.masthead .page-heading,
+header.masthead .post-heading,
+header.masthead .site-heading {
+  color: #fff;
+}
+header.masthead .page-heading,
+header.masthead .site-heading {
+  text-align: center;
+}
+header.masthead .page-heading h1, header.masthead .page-heading .h1,
+header.masthead .site-heading h1,
+header.masthead .site-heading .h1 {
+  font-size: 3rem;
+}
+header.masthead .page-heading .subheading,
+header.masthead .site-heading .subheading {
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1.1;
+  display: block;
+  margin-top: 0.625rem;
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+header.masthead .post-heading h1, header.masthead .post-heading .h1 {
+  font-size: 2.25rem;
+}
+header.masthead .post-heading .meta,
+header.masthead .post-heading .subheading {
+  line-height: 1.1;
+  display: block;
+}
+header.masthead .post-heading .subheading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.75rem 0 2rem;
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+header.masthead .post-heading .meta {
+  font-size: 1.25rem;
+  font-weight: 300;
+  font-style: italic;
+  font-family: "Lora", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+header.masthead .post-heading .meta a {
+  color: #fff;
+}
+@media (min-width: 992px) {
+  header.masthead {
+    padding-top: 2rem;
+    padding-bottom: 7rem;
+  }
+  header.masthead .page-heading h1, header.masthead .page-heading .h1,
+header.masthead .site-heading h1,
+header.masthead .site-heading .h1 {
+    font-size: 5rem;
+  }
+  header.masthead .post-heading h1, header.masthead .post-heading .h1 {
+    font-size: 3.5rem;
+  }
+  header.masthead .post-heading .subheading {
+    font-size: 1.875rem;
+  }
+}
+
+.section-heading {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-top: 3.75rem;
+  margin-bottom: 3.75rem;
+}
+
+.caption {
+  font-size: 0.875rem;
+  font-style: italic;
+  display: block;
+  margin: 0;
+  padding: 0.625rem;
+  text-align: center;
+}
+
+.post-preview > a,
+main a,
+article a {
+  color: var(--bs-danger);
+}
+article a {
+  text-decoration: none;
+}
+.post-preview > a:focus, .post-preview > a:hover,
+main a:focus, main a:hover,
+article a:focus, article a:hover {
+  text-decoration: none;
+  color: var(--bs-white);
+}
+.post-preview > a > .post-title {
+  font-size: 1.875rem;
+  margin-top: 1.875rem;
+  margin-bottom: 0.625rem;
+}
+.post-preview > a > .post-subtitle {
+  font-weight: 300;
+  margin-bottom: 0.625rem;
+}
+.post-preview > .post-meta {
+  font-size: 1.125rem;
+  font-style: italic;
+  margin-top: 0;
+  color: #6c757d;
+}
+.post-preview > .post-meta > a {
+  text-decoration: none;
+}
+@media (min-width: 992px) {
+  .post-preview > a > .post-title {
+    font-size: 2.25rem;
+  }
+}
+
+.site-logo {
+  height: 128px;
+  width: auto;
+}
+
+main img {
+  max-width: 100%;
+}
+
+.article-heading {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 2.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--bs-white);
+}
+.article-heading h1 {
+  /* border-bottom: 2px solid var(--bs-danger);
+  padding-bottom: 1rem; */
+  color: var(--bs-danger);
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.article-heading h2.subheading:empty {
+  display: none;
+}
+.article-heading .meta {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 400;
+}
+.next-prev {
+  font-size: 1rem;
+}
+article h2.subheading > a.anchorjs-link {
+  display: none;
+}
+
+/* ------------------------------ */
+/* ********* MUSIC page ********* */
+/* ------------------------------ */
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+      margin-left: -50px;
+      margin-right: -50px;
+  }
+
+  .music-grid-item {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .music-grid-image-wrap {
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+  }
+
+  .music-grid-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease, opacity 0.25s ease-out;
+  }
+
+    .music-grid-item { --angle: 2deg; }
+    .music-grid-item:nth-of-type(2n) { --angle: -2deg; }
+
+  .music-grid-item:hover .music-grid-image,
+  .music-grid-item:focus-visible .music-grid-image {
+    transform: scale(1.08) rotateZ(var(--angle));
+    opacity: 0.8;
+  }
+
+  @media (max-width: 768px) {
+    .music-grid {
+      grid-template-columns: 1fr;
+    }
+      .music-grid-image-wrap { position: relative; max-height: 256px; text-align: center; margin: 0 auto; }
+  }
+
+  /* Desktop hover dropdown (>= 992px) */
+@media (min-width: 992px) {
+  #mainNav .nav-item.hover-dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+    background-color: var(--bs-black);
+    border-color: rgba(255, 255, 255, 0.25);
+  }
+
+  #mainNav .nav-item.hover-dropdown > .dropdown-menu .dropdown-item {
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.0625em;
+    text-transform: uppercase;
+  }
+
+  #mainNav .nav-item.hover-dropdown > .dropdown-menu .dropdown-item:hover,
+  #mainNav .nav-item.hover-dropdown > .dropdown-menu .dropdown-item:focus {
+    color: rgba(255, 255, 255, 0.8);
+    background-color: transparent;
+  }
+}
+
+/* Mobile indented subpage list (< 992px) */
+@media (max-width: 991.98px) {
+  #mainNav .nav-item.hover-dropdown > .dropdown-menu {
+    display: block;
+    position: static;
+    float: none;
+    background-color: transparent;
+    border: 0;
+    box-shadow: none;
+    margin: 0 0 0.25rem 0;
+    padding: 0 0 0 1.25rem;
+  }
+
+  #mainNav .nav-item.hover-dropdown > .dropdown-menu .dropdown-item {
+    color: inherit;
+    padding: 0.35rem 0;
+    background-color: transparent;
+  }
+
+  #mainNav .nav-item.hover-dropdown > .dropdown-menu .dropdown-item:hover,
+  #mainNav .nav-item.hover-dropdown > .dropdown-menu .dropdown-item:focus {
+    opacity: 0.8;
+    background-color: transparent;
+  }
+
+  #mainNav .nav-item.hover-dropdown > .dropdown-toggle::after {
+    display: none;
+  }
+}
