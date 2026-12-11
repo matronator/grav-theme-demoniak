@@ -1,10 +1,14 @@
 # v0.1.1
-##  12/11/2026
+## 2026-12-11
 
-- Added style for the new Music page
-- Added dropdown for the Music menu item
-- Added favicon
+1. [](#new)
+    * Favicon
+    * Navigation dropdowns
+2. [](#improved)
+    * Style for Music page
 
-##  06/14/2022
+# v0.1.0
+## 2022-06-14
 
-- ChangeLog started...
+1. [](#new)
+    * Init
