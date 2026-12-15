@@ -155,7 +155,7 @@ header.masthead .site-heading .h1 {
   text-align: center;
 }
 
-.post-preview > a,
+.post-preview a,
 main a,
 article a {
   color: var(--bs-danger);
@@ -163,7 +163,7 @@ article a {
 article a {
   text-decoration: none;
 }
-.post-preview > a:focus, .post-preview > a:hover,
+.post-preview a:focus, .post-preview a:hover,
 main a:focus, main a:hover,
 article a:focus, article a:hover {
   text-decoration: none;
